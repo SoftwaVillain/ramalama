@@ -15,7 +15,7 @@ Follow the installation instructions provided in the [NVIDIA Container Toolkit i
 
 ---
 
-### Example: Installation using APT (For Distros like Ubuntu)
+### Installation using APT (For Distros like Ubuntu)
 
 1. **Configure the Production Repository:**
    ```bash
